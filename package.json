@@ -1,0 +1,29 @@
+{
+  "name": "microsoft-auth-service",
+  "version": "1.0.0",
+  "description": "Dedicated Microsoft Graph API authentication service for MCP servers",
+  "main": "auth-server.js",
+  "scripts": {
+    "start": "node auth-server.js",
+    "dev": "nodemon auth-server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.0.1",
+    "mongoose": "^8.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "keywords": [
+    "microsoft",
+    "graph",
+    "oauth",
+    "authentication",
+    "mcp"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
+
+
